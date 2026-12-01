@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#a63a2e"/>
+  <rect x="6" y="6" width="52" height="52" rx="6" fill="none" stroke="#f7edda" stroke-width="1.5" opacity=".55"/>
+  <text x="32" y="45" font-family="KaiTi,STKaiti,serif" font-size="36" fill="#fdf7ec" text-anchor="middle">香</text>
+</svg>

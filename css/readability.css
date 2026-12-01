@@ -1,0 +1,265 @@
+/* =========================================================
+   可读性与上手引导
+   先看清，再知道下一步做什么
+   ========================================================= */
+
+html.game-html { font-size: 18px; }
+
+body.game-body { font-size: 1rem; }
+
+/* ---------- 基础字级 ---------- */
+.page-sub { font-size: .94rem; line-height: 1.9; }
+.page-title small { font-size: .78rem; letter-spacing: .04em; }
+.back-link { font-size: .88rem; }
+.btn { font-size: .92rem; }
+.btn.small { font-size: .82rem; }
+.btn.big { font-size: 1rem; }
+
+/* ---------- HUD ---------- */
+.hud-day { font-size: 1rem; letter-spacing: .12em; }
+.hud-weather { font-size: .82rem; }
+.hud-sub { font-size: .72rem; letter-spacing: .16em; }
+.hud-lv { font-size: .8rem; }
+.hud-coins { font-size: .88rem; padding: 3px 10px; }
+.hud-rep { font-size: .78rem; padding: 3px 9px; }
+
+/* ---------- 香阁 ---------- */
+.hub-day { font-size: clamp(1.35rem, 2.2vw, 1.8rem); }
+.hub-day-sub { font-size: .84rem; letter-spacing: .16em; }
+.hub-stats { font-size: .74rem; line-height: 1.8; }
+.hub-best { font-size: .7rem; }
+.hub-task-kicker { font-size: .74rem; }
+.hub-task-title { font-size: 1.42rem; }
+.hub-task-text { font-size: .94rem; line-height: 1.95; }
+.hub-task-actions .btn { font-size: .9rem; padding: .5em 1.2em; }
+.hub-task-tags { display: inline-flex; align-items: center; gap: 8px; }
+.guide-btn {
+  font-size: .76rem; letter-spacing: .06em; color: #8a6a35;
+  padding: 3px 9px; border-radius: 20px; border: 1px solid rgba(138, 106, 69, .32);
+  background: rgba(255, 253, 247, .48);
+}
+.guide-btn:hover { color: var(--red); border-color: rgba(166, 58, 46, .4); background: #fffdf8; }
+
+.hub-biz { width: 350px; }
+.hb-main span { font-size: .74rem; letter-spacing: .1em; }
+.hb-main b { font-size: 2rem; }
+.hb-main em { font-size: .76rem; }
+.hb-sub { font-size: .76rem; }
+.hb-sub b { font-size: 1.02rem; }
+.hb-actions button { font-size: .76rem; padding: 8px 2px; }
+.dock-btn span { font-size: .9rem; }
+.dock-btn small { font-size: .68rem; }
+
+/* ---------- 订单 ---------- */
+.order-strip { font-size: .78rem; }
+.order-strip b { font-size: 1rem; }
+.order-slots { font-size: .82rem; }
+.oc-name { font-size: 1.15rem; }
+.oc-due { font-size: .72rem; }
+.oc-line { font-size: .9rem; line-height: 1.85; }
+.oc-req span { font-size: .74rem; padding: 2px 8px; }
+.oc-money { font-size: .8rem; }
+.oc-budget b { font-size: 1.18rem; }
+.oc-cost { font-size: .74rem; }
+.oc-actions .btn { font-size: .84rem; padding: .42em .9em; }
+.order-history h2 { font-size: 1rem; }
+.oh-row { font-size: .76rem; }
+.orders-tip {
+  margin: -4px 0 14px; padding: 9px 13px; border-radius: 8px;
+  background: rgba(201, 169, 106, .12); border: 1px solid rgba(201, 169, 106, .3);
+  font-size: .84rem; line-height: 1.8; color: #6d5a45;
+}
+.orders-tip b { color: var(--red); font-weight: 400; }
+
+/* ---------- 进料 ---------- */
+.market-legend { font-size: .74rem; }
+.market-grid { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+.market-tier h2 { font-size: 1.1rem; }
+.mi-main b { font-size: .92rem; }
+.mi-price { font-size: .74rem; }
+.mi-stock { font-size: .68rem; }
+.mi-buy button { font-size: .72rem; min-width: 34px; padding: 4px 6px; }
+.mi-lock { font-size: .66rem; }
+
+/* ---------- 账房 ---------- */
+.ledger-card span { font-size: .72rem; }
+.ledger-card em { font-size: .68rem; }
+.ledger-card b { font-size: 1.65rem; }
+.ledger-hint { font-size: .72rem; line-height: 1.8; }
+.ledger-row { font-size: .76rem; padding: 8px 4px; }
+.lr-day { font-size: .66rem; }
+.lr-type { font-size: .64rem; }
+.stash-row { font-size: .78rem; }
+.stash-row b { font-size: .94rem; }
+.quarter-panel p { font-size: .7rem; }
+
+/* ---------- 铺子 ---------- */
+.uc-name { font-size: 1.15rem; }
+.uc-lv { font-size: .68rem; }
+.uc-desc { font-size: .84rem; line-height: 1.85; }
+.uc-effect { font-size: .76rem; line-height: 1.7; }
+.uc-reason { font-size: .7rem; line-height: 1.6; color: #9a5a44; }
+.upgrade-card .btn { font-size: .86rem; }
+.tech b { font-size: .9rem; }
+.tech em { font-size: .68rem; }
+
+/* ---------- 剧情 / 确认框 ---------- */
+.story-who { font-size: .74rem; }
+.story-lines p { font-size: .98rem; line-height: 2.05; }
+.story-effect { font-size: .8rem; line-height: 1.8; }
+.settle-row { font-size: .86rem; }
+.settle-note { font-size: .7rem; }
+.confirm-text { font-size: .9rem; }
+.miss-list { font-size: .86rem; }
+
+/* ---------- 订单条幅 ---------- */
+.order-banner { font-size: .82rem; line-height: 1.6; }
+.order-banner .ob-kicker { font-size: .68rem; }
+.order-banner b { font-size: 1.04rem; }
+
+/* ---------- 成单 ---------- */
+.result-inner { padding: 16px 32px 18px; }
+.result-main { margin: 4px 0; }
+.result-pendant .bracelet { width: 178px; }
+.result-scores { padding: 4px 0; gap: 2px 14px; }
+.result-settle { margin: 6px 0 2px; padding: 6px 0; }
+.result-rewards { margin-top: 3px; }
+.result-actions { margin-top: 6px; }
+.result-sub { font-size: .84rem; }
+.result-guest-line { font-size: .84rem; }
+.result-guest-line em { font-size: .7rem; }
+.one-score { font-size: .78rem; }
+.result-settle span { font-size: .66rem; }
+.result-settle b { font-size: .95rem; }
+.result-rewards { font-size: .76rem; }
+.result-note { font-size: .68rem; }
+.result-practice { font-size: .78rem; }
+.result-actions .btn { font-size: .9rem; }
+.result-kicker { font-size: .74rem; }
+
+/* ---------- 制珠工序 ---------- */
+.step-know { font-size: .74rem; padding: 4px 10px; }
+.step-first { font-size: .72rem; }
+.step-done-title { font-size: clamp(1.5rem, 3vw, 2rem); }
+.step-done-hint { font-size: .86rem; }
+.mg-label { font-size: .8rem; }
+.mg-hint { font-size: .78rem; }
+.mg-actions .btn { font-size: .88rem; }
+.string-tip { font-size: .78rem; }
+.so-label { font-size: .78rem; }
+.opt { font-size: .78rem; }
+
+/* ---------- 引导弹窗 ---------- */
+.guide-modal { width: min(680px, 94vw); }
+.guide-modal .modal-title { font-size: 1.28rem; letter-spacing: .1em; }
+.guide-modal .modal-body { padding: 22px 24px; }
+.guide-lead { font-size: 1rem; line-height: 1.9; color: #5c4a3a; margin-bottom: 16px; }
+.guide-steps { display: flex; flex-direction: column; gap: 10px; }
+.guide-step {
+  display: flex; gap: 14px; align-items: flex-start;
+  padding: 13px 15px; border-radius: 10px;
+  background: rgba(255, 253, 247, .62); border: 1px solid var(--line-soft);
+}
+.guide-step > b {
+  flex: 0 0 auto; width: 32px; height: 32px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--red); color: #fdf7ec;
+  font-family: var(--font-kai); font-size: 1.08rem; font-weight: 400;
+}
+.guide-step h4 { font-family: var(--font-kai); font-weight: 500; font-size: 1.08rem; letter-spacing: .06em; color: #3f3025; margin-bottom: 3px; }
+.guide-step p { font-size: .9rem; line-height: 1.78; color: #6d5a45; }
+.guide-note { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line); font-size: .84rem; line-height: 1.8; color: #8a6a35; }
+.guide-modal .modal-foot { gap: 8px; }
+.guide-modal .modal-foot .btn { font-size: .92rem; }
+
+/* ---------- 上手四步 ---------- */
+.guide-track { display: flex; flex-wrap: wrap; gap: 5px; margin: 9px 0 11px; }
+.guide-track span {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 9px; border-radius: 20px; border: 1px solid transparent;
+  font-size: .74rem; letter-spacing: .04em; color: #8a7560;
+  background: rgba(138, 106, 69, .06);
+}
+.guide-track b {
+  display: grid; place-items: center; width: 16px; height: 16px; border-radius: 50%;
+  font-family: var(--font-sans); font-size: .68rem; font-weight: 400;
+  background: rgba(138, 106, 69, .14); color: #8a7560;
+}
+.guide-track .on { color: var(--red); background: rgba(166, 58, 46, .07); border-color: rgba(166, 58, 46, .28); }
+.guide-track .on b { background: var(--red); color: #fdf7ec; }
+.guide-track .done { color: #4e6b5c; background: rgba(110, 139, 124, .1); }
+.guide-track .done b { background: #6e8b7c; color: #f5f0e6; }
+
+/* ---------- 窄屏 ---------- */
+@media (max-width: 860px) {
+  html.game-html { font-size: 18px; }
+  .hub-biz { width: 100%; }
+  .hub-task-title { font-size: 1.28rem; }
+  .guide-modal { width: 94vw; }
+}
+
+@media (max-width: 600px) {
+  .hud { gap: 6px; padding: 0 9px; }
+  .hud-day { font-size: .86rem; letter-spacing: .06em; }
+  .hud-weather { font-size: .74rem; }
+  .hud-rep { font-size: .72rem; padding: 2px 7px; }
+  .hud-coins { font-size: .8rem; padding: 2px 8px; }
+  .hub-day { font-size: 1.3rem; }
+  .hub-day-sub { font-size: .78rem; }
+  .hub-stats { font-size: .68rem; line-height: 1.7; }
+  .hub-best { font-size: .64rem; }
+  .hub-biz { padding: 10px 12px; }
+  .hb-main b { font-size: 1.65rem; }
+  .hb-main em { font-size: .72rem; }
+  .hb-sub { font-size: .72rem; }
+  .hb-actions button { font-size: .7rem; padding: 7px 1px; }
+  .hub-task { padding: 18px 18px 16px; }
+  .hub-task-title { font-size: 1.22rem; }
+  .hub-task-text { font-size: .9rem; }
+  .hub-task-actions .btn { font-size: .86rem; }
+  .guide-track span { font-size: .7rem; padding: 3px 7px; }
+  .guide-step { padding: 11px 12px; gap: 10px; }
+  .guide-step > b { width: 28px; height: 28px; font-size: 1rem; }
+  .guide-step h4 { font-size: 1rem; }
+  .guide-step p { font-size: .86rem; }
+  .guide-lead { font-size: .92rem; }
+  .guide-note { font-size: .8rem; }
+  .toast { font-size: .74rem; padding: 7px 12px; }
+  .market-grid { grid-template-columns: 1fr 1fr; gap: 7px; }
+  .market-item { padding: 7px; gap: 5px; }
+  .mi-art { width: 34px; height: 34px; }
+  .mi-main b { font-size: .88rem; }
+  .mi-price { font-size: .72rem; }
+  .mi-stock { font-size: .66rem; }
+  .mi-buy button { font-size: .7rem; min-width: 34px; padding: 4px 5px; }
+  .ledger-card span { font-size: .68rem; }
+  .ledger-card em { font-size: .64rem; }
+  .ledger-card b { font-size: 1.35rem; }
+  .orders-tip { font-size: .8rem; }
+  .oc-line { font-size: .88rem; }
+  .oc-req span { font-size: .72rem; }
+  .oc-actions .btn { font-size: .82rem; }
+  .order-strip { font-size: .74rem; }
+  .order-slots { font-size: .78rem; }
+
+  /* 手机上把引导做成整页，字够大，按钮够得着 */
+  .guide-modal {
+    position: fixed; inset: 0; width: 100vw; max-width: none;
+    height: 100vh; height: 100dvh; max-height: none; margin: 0;
+    border-radius: 0; border: 0; background: #f8f2e7;
+    display: flex; flex-direction: column;
+  }
+  .guide-modal .modal-head { flex: 0 0 auto; padding: 18px 20px 10px; }
+  .guide-modal .modal-title { font-size: 1.12rem; letter-spacing: .04em; }
+  .guide-modal .modal-body { flex: 1; min-height: 0; overflow-y: auto; padding: 8px 18px 18px; }
+  .guide-modal .modal-foot {
+    flex: 0 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+    background: #f8f2e7; border-top: 1px solid var(--line-soft);
+  }
+  .guide-modal .modal-foot .btn { width: 100%; font-size: .86rem; padding: .72em .5em; }
+  .guide-lead { font-size: .9rem; margin-bottom: 12px; }
+  .guide-step { padding: 11px 12px; }
+  .guide-step h4 { font-size: 1rem; }
+  .guide-step p { font-size: .84rem; line-height: 1.7; }
+  .guide-note { font-size: .78rem; }
+}

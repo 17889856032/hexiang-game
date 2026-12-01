@@ -1,0 +1,136 @@
+/* =========================================================
+   香道图鉴页
+   ========================================================= */
+.codex-body { padding-top: 62px; background: var(--paper); }
+.codex-main { min-height: 60vh; }
+.codex-hero {
+  position: relative; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 80% 0%, rgba(201, 169, 106, .16), transparent 55%),
+    linear-gradient(180deg, #f7f1e5, #efe4d2);
+  border-bottom: 1px solid var(--line-soft);
+}
+.codex-hero::after {
+  content: ""; position: absolute; right: -4%; bottom: -30%; width: 46%; height: 130%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Cpath d='M0 190Q60 120 120 150T240 120Q300 90 400 150V200H0Z' fill='%236e8b7c' opacity='.1'/%3E%3Cpath d='M0 200Q80 160 160 180T280 160Q340 150 400 180V200H0Z' fill='%236e8b7c' opacity='.14'/%3E%3C/svg%3E") no-repeat right bottom / contain;
+  pointer-events: none;
+}
+.codex-hero-inner { position: relative; z-index: 2; width: min(1160px, 90vw); margin: 0 auto; padding: clamp(34px, 6vw, 64px) 0 clamp(30px, 5vw, 50px); }
+.back-home { display: inline-block; font-size: .7rem; color: #8a7560; letter-spacing: .1em; margin-bottom: 22px; }
+.back-home:hover { color: var(--red); }
+.codex-hero h1 {
+  font-family: var(--font-kai); font-weight: 500;
+  font-size: clamp(2.2rem, 4.8vw, 3.8rem); letter-spacing: .14em;
+  line-height: 1.35; color: #3a2c22; margin-bottom: 12px;
+}
+.codex-hero p { max-width: 40em; color: #6d5a45; font-size: .84rem; line-height: 2; }
+.codex-search { position: relative; margin-top: 24px; max-width: 460px; }
+.codex-search input {
+  width: 100%; padding: 11px 120px 11px 16px; border-radius: 999px;
+  border: 1px solid var(--line); background: rgba(255, 253, 247, .7);
+  font-family: var(--font-serif); font-size: .8rem; color: var(--ink); outline: none;
+  transition: .2s;
+}
+.codex-search input:focus { border-color: rgba(166, 58, 46, .5); background: #fffdf8; box-shadow: 0 0 0 3px rgba(166, 58, 46, .07); }
+.codex-search span { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: .62rem; color: #a0917f; letter-spacing: .08em; }
+
+.codex-wrap {
+  width: min(1160px, 90vw); margin: 0 auto;
+  display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(24px, 4vw, 52px);
+  padding: clamp(28px, 4vw, 50px) 0 clamp(60px, 8vw, 100px);
+  align-items: start;
+}
+.codex-side { position: sticky; top: 86px; }
+.codex-side nav { display: flex; flex-direction: column; gap: 3px; border-left: 1px solid var(--line); }
+.codex-side nav button {
+  display: grid; grid-template-columns: 1fr auto; gap: 0 6px; text-align: left;
+  padding: 10px 14px; border-left: 2px solid transparent; margin-left: -1px;
+  transition: .2s;
+}
+.codex-side nav button:hover { background: rgba(138, 106, 69, .05); }
+.codex-side nav button.on { border-left-color: var(--red); background: rgba(166, 58, 46, .04); }
+.codex-side nav b { font-family: var(--font-kai); font-weight: 400; font-size: .95rem; letter-spacing: .12em; color: #4d3c2e; }
+.codex-side nav span { grid-column: 1; font-size: .58rem; color: #a0917f; }
+.codex-side nav em { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-style: normal; font-size: .62rem; color: #a0917f; }
+.codex-side nav button.on em { color: var(--red); }
+.codex-side-note { margin-top: 26px; padding: 14px; border: 1px dashed var(--line); border-radius: 8px; }
+.codex-side-note p { font-size: .66rem; color: #8a7560; line-height: 1.8; }
+.codex-side-note a { display: inline-block; margin-top: 6px; font-family: var(--font-kai); font-size: .72rem; color: var(--red); letter-spacing: .08em; }
+
+.codex-content-head { padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+.codex-content-head h2 { font-family: var(--font-kai); font-weight: 500; font-size: 1.5rem; letter-spacing: .18em; color: #3a2c22; }
+.codex-content-head p { font-size: .74rem; color: #8a7560; margin-top: 3px; }
+.codex-grid { display: grid; gap: 12px; }
+.codex-grid.herbs { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.codex-grid.steps { grid-template-columns: 1fr; }
+.codex-grid.formulas { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.codex-grid.culture { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+
+.cx-herb {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+  padding: 14px; border-radius: 12px; border: 1px solid var(--line-soft);
+  background: rgba(255, 253, 247, .55); text-align: left;
+  transition: transform .22s, box-shadow .22s, border-color .22s;
+}
+.cx-herb:hover { transform: translateY(-3px); border-color: var(--line); box-shadow: 0 14px 30px rgba(90, 66, 42, .1); }
+.cx-herb .herb-art { width: 70px; height: 70px; }
+.cx-herb h3 { font-family: var(--font-kai); font-weight: 400; font-size: 1rem; letter-spacing: .1em; color: #3a2c22; display: flex; align-items: center; gap: 6px; }
+.cx-herb .look { font-size: .62rem; color: #a0917f; }
+.cx-herb .nature { margin-top: 6px; font-size: .66rem; color: #6d5a45; }
+
+.cx-step {
+  display: grid; grid-template-columns: 52px 1fr auto; gap: 16px; align-items: center;
+  padding: 16px 18px; border-radius: 10px; border: 1px solid var(--line-soft);
+  background: rgba(255, 253, 247, .55); text-align: left; transition: .2s;
+}
+.cx-step:hover { border-color: var(--line); background: #fffdf8; }
+.cx-step .no { font-family: var(--font-kai); font-size: 1.4rem; color: rgba(166, 58, 46, .5); }
+.cx-step h3 { font-family: var(--font-kai); font-weight: 400; font-size: 1.05rem; letter-spacing: .12em; color: #3a2c22; }
+.cx-step p { font-size: .68rem; color: #8a7560; }
+.cx-step .dim { font-size: .6rem; color: #a0917f; letter-spacing: .08em; text-align: right; }
+.cx-step .dim b { display: block; font-weight: 400; color: #8a6a35; }
+
+.cx-formula {
+  padding: 20px; border-radius: 12px; border: 1px solid var(--line-soft);
+  background: linear-gradient(160deg, rgba(253, 250, 243, .9), rgba(242, 232, 215, .7));
+  text-align: left; transition: .22s; position: relative; overflow: hidden;
+}
+.cx-formula:hover { transform: translateY(-3px); border-color: var(--line); box-shadow: 0 16px 34px rgba(90, 66, 42, .1); }
+.cx-formula::after { content: "香"; position: absolute; right: 10px; bottom: -6px; font-family: var(--font-kai); font-size: 4rem; color: rgba(166, 58, 46, .05); }
+.cx-formula h3 { font-family: var(--font-kai); font-weight: 400; font-size: 1.2rem; letter-spacing: .14em; color: #3a2c22; }
+.cx-formula .scent { font-size: .7rem; color: var(--red); margin: 4px 0 10px; }
+.cx-formula .roles { display: flex; flex-direction: column; gap: 3px; font-size: .68rem; color: #6d5a45; }
+.cx-formula .roles b { font-family: var(--font-kai); font-weight: 400; color: rgba(166, 58, 46, .75); margin-right: 5px; }
+.cx-formula .foot { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line-soft); font-size: .58rem; color: #a0917f; }
+
+.cx-culture { padding: 18px; border-radius: 10px; border: 1px solid var(--line-soft); background: rgba(255, 253, 247, .55); text-align: left; transition: .2s; }
+.cx-culture:hover { border-color: var(--line); background: #fffdf8; }
+.cx-culture .kicker { font-size: .54rem; letter-spacing: .24em; color: #a0917f; }
+.cx-culture h3 { font-family: var(--font-kai); font-weight: 400; font-size: 1.05rem; letter-spacing: .12em; color: #3a2c22; margin: 2px 0 6px; }
+.cx-culture p { font-size: .7rem; color: #8a7560; line-height: 1.8; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+.cx-empty { padding: 50px 20px; text-align: center; color: #9a8b7a; font-size: .8rem; }
+.cx-tag { font-size: .58rem; padding: 1px 6px; border-radius: 2px; background: rgba(138, 106, 69, .1); color: #7c674f; }
+.cx-tag.mid { background: rgba(110, 139, 124, .14); color: #4d6f5e; }
+.cx-tag.rare { background: rgba(201, 169, 106, .2); color: #8a5a2a; }
+
+@media (max-width: 860px) {
+  .codex-body { padding-top: 56px; }
+  .codex-wrap { grid-template-columns: 1fr; gap: 20px; }
+  .codex-side { position: static; }
+  .codex-side nav { flex-direction: row; overflow-x: auto; border-left: none; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  .codex-side nav button { min-width: 120px; border-left: none; border-bottom: 2px solid transparent; flex: 0 0 auto; }
+  .codex-side nav button.on { border-left: none; border-bottom-color: var(--red); }
+  .codex-side-note { display: none; }
+  .codex-grid.herbs { grid-template-columns: 1fr 1fr; }
+  .codex-grid.steps { grid-template-columns: 1fr; }
+  .codex-hero h1 { font-size: 2.1rem; }
+}
+@media (max-width: 600px) {
+  .codex-grid.herbs { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .cx-herb { padding: 10px; }
+  .cx-herb .herb-art { width: 54px; height: 54px; }
+  .cx-step { grid-template-columns: 36px 1fr; gap: 10px; }
+  .cx-step .dim { display: none; }
+  .codex-search input { padding-right: 90px; }
+}

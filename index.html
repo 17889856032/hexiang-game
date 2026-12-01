@@ -1,0 +1,273 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#16110d">
+<title>合香珠香铺 · 珠事香宜｜国风合香经营游戏</title>
+<meta name="description" content="一间隐在深巷的香铺，一季三十日的经营。接客人的定制帖，进料、配伍、亲手成佩、交单收钱；料钱、房租、季税都要算。剧情推进，才开进阶香材与拜师工艺。">
+<meta property="og:title" content="合香珠香铺 · 珠事香宜">
+<meta property="og:description" content="国风合香经营游戏：接帖、进料、制珠、交单、算账，三十日一季。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="preview/site-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/img/room.webp">
+<link rel="stylesheet" href="css/site.css?v=3">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="珠事香宜首页">
+    <span class="brand-seal">香</span>
+    <span class="brand-text">珠事香宜<small>合香珠学徒日记</small></span>
+  </a>
+  <nav class="nav-links" aria-label="主导航">
+    <a href="#world">香阁</a>
+    <a href="#business">经营</a>
+    <a href="#craft">十一道工序</a>
+    <a href="#herbs">香材谱</a>
+    <a href="#formulas">香方</a>
+    <a href="codex.html">香道图鉴</a>
+  </nav>
+  <a class="nav-cta" href="game.html">接手香铺</a>
+  <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+  <!-- 封面 -->
+  <section class="hero">
+    <div class="hero-bg" role="img" aria-label="珠事香宜香阁的晨窗，案上香炉细烟初起"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-inner">
+      <div class="hero-kicker">国风合香 · 香铺经营</div>
+      <h1 class="hero-title">合香珠<br><span>学徒日记</span></h1>
+      <div class="hero-rule"></div>
+      <p class="hero-sub">一间香铺的三十日</p>
+      <p class="hero-desc">你是珠事香宜的管家。客人递帖定制，你读要求、进料、配伍、亲手成佩，交单收钱；房租、灯油、季税一笔笔从账上走。30 天一季，剧情推进才开进阶香材、蜜法与拜师工艺。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="game.html">接手香铺 <i>→</i></a>
+        <a class="btn btn-ghost" href="#business">先看看怎么经营</a>
+      </div>
+      <p class="hero-meta">接帖 · 进料 · 配伍 · 制珠 · 交单 · 算账</p>
+    </div>
+    <div class="hero-seal">珠事香宜<br>百年香阁</div>
+    <div class="hero-crane" id="heroCrane" aria-hidden="true"></div>
+    <div class="hero-scroll"><span></span>向下 · 慢慢看</div>
+  </section>
+
+  <!-- 香阁 -->
+  <section class="section world" id="world">
+    <div class="section-inner">
+      <div class="section-label reveal">一 · 香阁</div>
+      <div class="world-grid">
+        <div class="world-copy reveal">
+          <h2>深巷走到尽头，<br>木格窗里透出一点暖光。</h2>
+          <p>百年老字号「珠事香宜」隐于市井深巷，世代守着中式合香的手艺。阁中所制合香珠，可安神、静心、怡情、雅趣，是旧时案头与衣襟上的常物。时值盛世，识得香道的人渐渐稀了，阁主便把铺子交到你手上。</p>
+          <p>你是这间香铺的管家。客人带预算和期限来，料要钱，房租要钱，做坏的料也收不回来。没人催你，可账会替你记着；三十日一季，撑过去，才谈得上把这门慢手艺传下去。</p>
+          <div class="world-stats">
+            <div><b>22</b><span>味香材</span></div>
+            <div><b>11</b><span>道古法工序</span></div>
+            <div><b>30</b><span>日为一季</span></div>
+            <div><b>5</b><span>类铺子添置</span></div>
+          </div>
+          <p class="world-quote">「你来得不早不晚，正好赶上今春的头料。」<em>—— 阁主</em></p>
+        </div>
+        <figure class="world-figure reveal">
+          <img src="assets/img/room.webp" alt="香阁室内，山水屏风与香炉" loading="lazy">
+          <figcaption>珠事香宜的晨窗下，一桌器物静候，细烟初起</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 经营 -->
+  <section class="section business" id="business">
+    <div class="section-inner">
+      <div class="section-label reveal">二 · 经营</div>
+      <h2 class="section-title reveal">一间香铺，<br class="sp">一季三十日</h2>
+      <p class="section-lead reveal">客人不是来听故事的，是来取一串合意的珠。读帖、报价、进料、排方、上手，交单那日才见合意。赚来的钱可以添柜台、换工具、收伙计，也可以压着本钱等下一批好料。</p>
+      <div class="biz-grid">
+        <article class="biz-card reveal">
+          <span class="biz-no">一</span>
+          <h3>客人的帖</h3>
+          <p>香性、颗数、绳色、预算、期限，都写在帖里。合意才付得爽快，误期帖子就跑了。</p>
+        </article>
+        <article class="biz-card reveal">
+          <span class="biz-no">二</span>
+          <h3>进料</h3>
+          <p>二十二味香材每日行情不同。便宜时多进，贵时少动；柜上存货，也是一笔压着的本钱。</p>
+        </article>
+        <article class="biz-card reveal">
+          <span class="biz-no">三</span>
+          <h3>账房</h3>
+          <p>营收、料钱、房租、灯油、季税，一笔笔入流水。每天打烊结算，三十日一季再抽季税。</p>
+        </article>
+        <article class="biz-card reveal">
+          <span class="biz-no">四</span>
+          <h3>铺子</h3>
+          <p>临街柜台多接单，趁手工具提品相，晾珠架省心，伙计能赶工，铺面撑预算。</p>
+        </article>
+        <article class="biz-card reveal">
+          <span class="biz-no">五</span>
+          <h3>季度剧情</h3>
+          <p>第三日开张，第八日进阶香材，第十五日学蜜法，季末拜师。剧情走到，门路才开。</p>
+        </article>
+        <article class="biz-card reveal">
+          <span class="biz-no">六</span>
+          <h3>手艺进阶</h3>
+          <p>进阶香材、稀有古香、蜜法和泥、拜师修香，都随剧情与拜师解锁；钱能添器物，添不了手。</p>
+        </article>
+      </div>
+      <div class="biz-ledger reveal">
+        <span>今日进账 <b>+134</b></span>
+        <span>料钱 <b class="minus">-45</b></span>
+        <span>房租灯油 <b class="minus">-10</b></span>
+        <span class="net">净利 <b>+79</b> 文</span>
+        <a href="game.html">去账房看看 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 十一道工序 -->
+  <section class="section craft" id="craft">
+    <div class="section-inner">
+      <div class="section-label reveal">三 · 手上的活</div>
+      <h2 class="section-title reveal">十一道工序，<br class="sp">一颗珠子从香材到手腕</h2>
+      <p class="section-lead reveal">原稿从搓丸直接跳到阴干，中间其实还隔着入模、穿孔两道手脚，粉也须先过一回筛。如今补成十一步，让一颗珠子走得和真实的手上功夫一样顺。</p>
+      <div class="process" id="process"><!-- JS 渲染 --></div>
+      <div class="craft-note reveal">
+        <div>
+          <h3>和泥双路线</h3>
+          <p>水法少量多次加水，泥性清冽，是新晋学徒入门默认的一路；蜜法以炼蜜和香，蜜能锁香、柔化火气，泥团更润，待到制香学徒那一阶才开。同一张晴窗，两路做出来气息微有不同。</p>
+        </div>
+        <div>
+          <h3>评第牵动这一单的工钱</h3>
+          <p>温润、尚可、待熟，仍不显红字，也不拦你往下做。但接单时，评第与合意会落到客人的银子上：做得好，工钱多、声望涨；做淡了也能交，只是少收几个钱。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 香材 -->
+  <section class="section herbs" id="herbs">
+    <div class="section-inner">
+      <div class="section-label reveal">四 · 香料谱</div>
+      <div class="herbs-head reveal">
+        <div>
+          <h2 class="section-title">二十二味香材，<br class="sp">分三阶渐开</h2>
+          <p class="section-lead">点开一味，见干料原貌、气味、性味、产地时令与常见配伍。反复研习便长熟练度，熟到一处，这味香的适宜用量自己就清楚了。</p>
+        </div>
+        <div class="herb-filter" id="herbFilter">
+          <button class="on" data-tier="all">全部</button>
+          <button data-tier="基础">基础</button>
+          <button data-tier="进阶">进阶</button>
+          <button data-tier="稀有">稀有</button>
+        </div>
+      </div>
+      <div class="herb-grid" id="herbGrid"><!-- JS --></div>
+    </div>
+  </section>
+
+  <!-- 香方 -->
+  <section class="section formulas" id="formulas">
+    <div class="section-inner">
+      <div class="section-label reveal">五 · 香方</div>
+      <h2 class="section-title reveal">君定主气，臣佐各守其位</h2>
+      <p class="section-lead reveal">一张香方像一小朝廷：君定主气，臣相帮衬，佐补其偏，使引其行、和其余。份数没有定式，同一味檀香，臣药换作陈皮便清润，换作艾草便温沉。</p>
+      <div class="formula-grid" id="formulaGrid"><!-- JS --></div>
+    </div>
+  </section>
+
+  <!-- 手札与来客 -->
+  <section class="section diary">
+    <div class="section-inner">
+      <div class="section-label reveal">六 · 灯下</div>
+      <div class="diary-grid">
+        <div class="diary-copy reveal">
+          <h2 class="section-title">每夜灯下记一页，<br>日子久了自成一册</h2>
+          <p>日记不只是串起剧情的线，更是可随时回看的合香手札：当日配比、工序评语、师父一句、来客回话，都收在同一页里。翻开来便是一串珠子从头到尾的来路。</p>
+          <ul class="diary-fields">
+            <li><i>日期</i>中式纪日，如入阁第三日、孟冬某日</li>
+            <li><i>天气</i>晴、阴、微雨、窗上有霜</li>
+            <li><i>今日所习</i>认了哪味香、走了哪道工序</li>
+            <li><i>师父一句</i>当日的一句提点，不评高下</li>
+            <li><i>随页附记</i>配比、工序雅词、香佩收录、来客回话</li>
+          </ul>
+          <a class="text-link" href="game.html">翻开手札 →</a>
+        </div>
+        <div class="diary-pages" id="diaryPages"><!-- JS --></div>
+      </div>
+      <div class="guest-quotes" id="guestQuotes"><!-- JS --></div>
+    </div>
+  </section>
+
+  <!-- 香铺规矩 -->
+  <section class="section rules">
+    <div class="section-inner">
+      <div class="section-label reveal">七 · 香铺的规矩</div>
+      <h2 class="section-title reveal">不拦人，<br class="sp">但账要认</h2>
+      <div class="rules-grid">
+        <div class="rule reveal"><span class="rule-no">一</span><h3>没有会结束游戏的一手</h3><p>做坏了仍可交单，钱少些、声望跌些，铺子还开得下去。料钱已下，练手不耗料，接单要算本。</p></div>
+        <div class="rule reveal"><span class="rule-no">二</span><h3>日子自己走</h3><p>没有实时倒计时。打烊才过一日，三十日一季；想慢慢做，便慢慢做。</p></div>
+        <div class="rule reveal"><span class="rule-no">三</span><h3>账要算清</h3><p>客人付的钱、料钱、房租灯油、季末一成不到的季税，都记在流水上。赚与亏，账房见。</p></div>
+        <div class="rule reveal"><span class="rule-no">四</span><h3>客人的帖有期限</h3><p>接了帖，一至三日内要交。误期帖子就跑了，声望也跌；实在做不了，可以推掉。</p></div>
+        <div class="rule reveal"><span class="rule-no">五</span><h3>手上要有准头</h3><p>捣粉看节拍，注水要收手，阴干看天行事。十一道皆温润，成串时才盖得下「一气呵成」，也才卖得上价。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="finale">
+    <div class="finale-bg"></div>
+    <div class="finale-inner reveal">
+      <div class="finale-kicker">香铺经营 · 三十日一季</div>
+      <h2>香铺的灯还亮着，<br>账上还留着明日进料的钱。</h2>
+      <p>明日大约又有人掀帘进来，递上一张没写尽的帖。接不接，怎么报价，用什么料，都由你。</p>
+      <div class="finale-actions">
+        <a class="btn btn-primary big" href="game.html">接手香铺</a>
+        <a class="btn btn-ghost big" href="codex.html">先翻香道图鉴</a>
+      </div>
+      <div class="finale-note">无需下载 · 手机与电脑皆可 · 存档在本机</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="about">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-seal">香</span>
+      <div><b>珠事香宜</b><span>合香珠学徒日记</span></div>
+    </div>
+    <div class="footer-col">
+      <h4>游玩</h4>
+      <a href="game.html">接手香铺</a>
+      <a href="#business">经营与账房</a>
+      <a href="codex.html">香道图鉴</a>
+      <a href="#craft">十一道工序</a>
+    </div>
+    <div class="footer-col">
+      <h4>设定</h4>
+      <a href="#world">香阁与人物</a>
+      <a href="#herbs">香料谱</a>
+      <a href="#formulas">香方谱</a>
+    </div>
+    <div class="footer-col">
+      <h4>关于</h4>
+      <p>依《合香珠学徒日记·图文完善版》设计定稿制作。游戏内美术为原创绘制与素材再创作，仅作同人演示。</p>
+    </div>
+  </div>
+  <div class="footer-base">
+    <span>© 2026 珠事香宜 · 合香珠学徒日记</span>
+    <span>沉浸式记录，一串合香珠的诞生</span>
+  </div>
+</footer>
+
+<div class="modal-layer" id="modalLayer"></div>
+<script src="js/data.js?v=3"></script>
+<script src="js/art.js?v=3"></script>
+<script src="js/site.js?v=3"></script>
+</body>
+</html>

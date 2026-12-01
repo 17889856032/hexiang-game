@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f0e6">
+<title>香道图鉴 · 合香珠学徒日记</title>
+<meta name="description" content="二十二味香材、十一道古法工序、七张香方与八则文化札记。合香珠学徒日记的香道图鉴。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/codex.css">
+</head>
+<body class="codex-body">
+
+<header class="nav solid" id="nav">
+  <a class="brand" href="index.html" aria-label="珠事香宜首页">
+    <span class="brand-seal">香</span>
+    <span class="brand-text">珠事香宜<small>合香珠学徒日记</small></span>
+  </a>
+  <nav class="nav-links" aria-label="主导航">
+    <a href="index.html#world">香阁</a>
+    <a href="index.html#craft">十一道工序</a>
+    <a href="index.html#herbs">香材谱</a>
+    <a href="codex.html">香道图鉴</a>
+  </nav>
+  <a class="nav-cta" href="game.html">入阁修习</a>
+  <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main class="codex-main">
+  <div class="codex-hero">
+    <div class="codex-hero-inner">
+      <a class="back-home" href="index.html">← 回站点首页</a>
+      <div class="section-label">香道图鉴 · 全帙</div>
+      <h1>草木有名，<br>工序有次第。</h1>
+      <p>二十二味香材、十一道古法工序、七张香方与八则文化札记。游戏里随做随收，此处先摊开给你看。</p>
+      <div class="codex-search">
+        <input id="search" type="search" placeholder="寻一味香、一道工序、一张方……" aria-label="搜索图鉴">
+        <span id="searchCount"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="codex-wrap">
+    <aside class="codex-side">
+      <nav id="codexNav" aria-label="图鉴分类">
+        <button class="on" data-cat="herbs"><b>香料谱</b><span>香材的辨识与性味</span><em>22</em></button>
+        <button data-cat="steps"><b>工序谱</b><span>十一道工的手法</span><em>11</em></button>
+        <button data-cat="formulas"><b>香方谱</b><span>君臣佐使的排布</span><em>7</em></button>
+        <button data-cat="culture"><b>文化札记</b><span>时令、香性与典故</span><em>8</em></button>
+      </nav>
+      <div class="codex-side-note">
+        <p>游戏内的图鉴分七类，另有香佩谱、客人手札与合香手札，随做随收。</p>
+        <a href="game.html">入阁去收 →</a>
+      </div>
+    </aside>
+
+    <section class="codex-content">
+      <header class="codex-content-head">
+        <h2 id="catTitle">香料谱</h2>
+        <p id="catDesc">每味香材的干料原貌、气味、性味、产地时令与常见配伍。</p>
+      </header>
+      <div id="content" class="codex-grid"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-base" style="margin-top:0;border-top:none">
+    <span>© 2026 珠事香宜 · 合香珠学徒日记</span>
+    <span>依《合香珠学徒日记·图文完善版》设计定稿制作</span>
+  </div>
+</footer>
+
+<div class="modal-layer" id="modalLayer"></div>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/codex.js"></script>
+</body>
+</html>
